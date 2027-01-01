@@ -117,4 +117,4 @@ There are no automated browser tests.
 - **The embedded map uses an unofficial Google address** and can stop working. The link to Google Maps does not depend on
   it.
 
-Made by [aljuhaeda](https://github.com/aljuhaeda).
+Made by [aljuhaeda](https://github.com/aljuhaeda). [MIT licence](LICENSE).
