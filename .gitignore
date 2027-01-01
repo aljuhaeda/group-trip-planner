@@ -1,0 +1,10 @@
+# secrets and real accounts
+.env*
+!.env.example
+*.local.md
+
+node_modules
+.next
+*.tsbuildinfo
+next-env.d.ts
+.vercel
